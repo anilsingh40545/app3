@@ -1,0 +1,150 @@
+{
+  "identity": {
+    "name": "YourFitWear",
+    "archetype": "The Performance Pro",
+    "tone": "Energetic, Precision, Aspirational, Community-Driven",
+    "design_philosophy": "Tactical Minimalism. High contrast, bold typography, and immersive imagery. The interface should feel like a high-end fitness tracking app met a luxury fashion store."
+  },
+  "typography": {
+    "headings": {
+      "family": "Barlow Condensed, sans-serif",
+      "weights": ["600", "700", "800"],
+      "usage": "All section titles, hero text, product names. Use uppercase for top-level headers.",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "family": "DM Sans, sans-serif",
+      "weights": ["400", "500", "700"],
+      "usage": "Descriptions, navigation, buttons, inputs.",
+      "letter_spacing": "tracking-normal"
+    },
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap"
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#2563EB",
+      "foreground": "#FFFFFF",
+      "description": "Royal Blue - Trust, Energy, Core Brand Color"
+    },
+    "secondary": {
+      "DEFAULT": "#06B6D4",
+      "foreground": "#FFFFFF",
+      "description": "Cyan - Freshness, Innovation, Highlights"
+    },
+    "accent": {
+      "DEFAULT": "#FB923C",
+      "foreground": "#0F172A",
+      "description": "Coral - Call to Actions, Alerts, Sale Tags"
+    },
+    "background": {
+      "light": "#F8FAFC",
+      "dark": "#020617",
+      "description": "Slate 50 (Light) / Slate 950 (Dark)"
+    },
+    "surface": {
+      "light": "#FFFFFF",
+      "dark": "#0F172A",
+      "description": "Pure White / Slate 900"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#64748B",
+      "inverse": "#FFFFFF"
+    }
+  },
+  "visual_enhancers": {
+    "radius": "rounded-none md:rounded-sm",
+    "shadows": {
+      "card": "shadow-[0_2px_8px_rgba(0,0,0,0.08)]",
+      "hover": "shadow-[0_12px_24px_rgba(37,99,235,0.15)]",
+      "glow": "drop-shadow-[0_0_15px_rgba(6,182,212,0.5)]"
+    },
+    "borders": "border border-slate-200 dark:border-slate-800",
+    "glassmorphism": "bg-white/80 backdrop-blur-md border-white/20 shadow-sm",
+    "gradients": {
+      "hero": "bg-gradient-to-r from-slate-900 to-slate-800",
+      "overlay": "bg-gradient-to-t from-black/60 via-black/20 to-transparent"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section": "py-16 md:py-24",
+      "element": "gap-6 md:gap-8"
+    },
+    "grids": {
+      "bento": "grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[300px]",
+      "product_list": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-blue-700 rounded-sm font-bold uppercase tracking-wide px-8 py-3 transition-all transform hover:-translate-y-0.5",
+      "secondary": "bg-white text-slate-900 border-2 border-slate-200 hover:border-primary hover:text-primary rounded-sm font-bold uppercase tracking-wide px-8 py-3",
+      "ghost": "text-slate-600 hover:text-primary font-medium hover:bg-slate-50"
+    },
+    "cards": {
+      "product": "group relative bg-white overflow-hidden transition-all hover:shadow-lg",
+      "feature": "bg-slate-50 p-8 border border-slate-100 hover:border-primary/20 transition-colors"
+    },
+    "inputs": "rounded-sm border-slate-200 focus:ring-2 focus:ring-primary/20 focus:border-primary bg-white"
+  },
+  "image_urls": {
+    "hero_carousel": [
+      {
+        "url": "https://images.unsplash.com/photo-1645973523719-8c0309cab700?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Urban Runner Mid-Air",
+        "position": "center"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6456127/pexels-photo-6456127.jpeg",
+        "alt": "Gym Workout Intensity",
+        "position": "center"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758599879666-d5a66a02225e?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Yoga Focus",
+        "position": "center"
+      }
+    ],
+    "categories": {
+      "men": "https://images.unsplash.com/photo-1758506971661-33fe941ca1e2?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "women": "https://images.unsplash.com/photo-1761035005546-62b8018b212a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "accessories": "https://images.pexels.com/photos/5769129/pexels-photo-5769129.jpeg"
+    },
+    "customization_mockups": [
+      "https://images.pexels.com/photos/12025472/pexels-photo-12025472.jpeg",
+      "https://images.pexels.com/photos/9558778/pexels-photo-9558778.jpeg"
+    ],
+    "logo": "https://customer-assets.emergentagent.com/job_fffbc9ba-b504-4343-978c-e29b81663895/artifacts/4o933qov_logo.jpg"
+  },
+  "customization_tool_specs": {
+    "tech_stack": ["@react-three/fiber", "@react-three/drei", "html2canvas"],
+    "fallback_mode": "2D Canvas Layering (if 3D performance is poor)",
+    "features": [
+      "Real-time color changing",
+      "Text overlay with drag/drop",
+      "Sticker/Logo upload",
+      "360-degree rotation"
+    ],
+    "ui_pattern": "Stepped Wizard (1. Product -> 2. Color -> 3. Design -> 4. Review)"
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts import to index.css immediately.",
+    "2. SETUP TAILWIND: Update tailwind.config.js with the colors and font families defined above.",
+    "3. CUSTOMIZATION PAGE: This is the 'Wow' factor. Use a split layout: Left side = Controls (Wizard), Right side = Interactive Preview (Canvas/3D).",
+    "4. PRODUCT CARDS: Do not use standard borders. Use whitespace and large images. Add a 'Quick Add' button that appears on hover.",
+    "5. NAVIGATION: Use a 'Mega Menu' for the Shop link to show categories visually.",
+    "6. MOBILE: Ensure the Customization Tool is usable on mobile (stack controls below the preview).",
+    "7. DATA-TESTID: Add data-testid attributes to all interactive elements (buttons, inputs, links) for testing."
+  ],
+  "universal_guidelines": [
+    "Avoid generic 'AI slop' designs. Use asymmetry and bold typography.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for overlays.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Use 'sonner' for toast notifications."
+  ]
+}
